@@ -1,0 +1,25 @@
+3
+1
+Kovalenko
+Oleksandr
+Petrovych
+Kyiv, vul. Khreshchatyk, 12
++380501112233
+1024
+Hypertension
+3
+Shevchenko
+Andriy
+Mykolayovych
+Odesa, vul. Deribasivska, 8
++380933334455
+765
+Bronchitis
+5
+Melnyk
+Mariya
+Vasylivna
+Kharkiv, vul. Sumska, 21
++380954445566
+5539
+Diabetes Mellitus
